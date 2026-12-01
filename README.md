@@ -1,4 +1,4 @@
-- Hi, I’m @rajdeepkd, a tech enthusiast, avid reader and a curious student
+- Hi, I’m @rajdeepkd.
 - Currently associated with IIIT, Guwahati as a Full Time Doctor of Phil. student and a teaching associate.
 - Exploring the domain of cybersecurity, FL and AI
 - Open to collaborate on all technical and non technical projects which diversify my knowlegde
